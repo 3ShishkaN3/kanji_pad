@@ -54,8 +54,8 @@ kanji_pad is an experimental offline kanji recognition stack. It features a stro
 - 🔌 gRPC API for backend integrations.
 
 ## Quick start
-1. **Install deps:** `pip install -r requirements.txt`.
-2. **Prepare data:**
+1. **Install dependencies:** `pip install -r requirements.txt`.
+2. **Prepare the data:**
    - Create a `data/` folder in the root directory.
    - Download SVG files from [KanjiVG](https://github.com/KanjiVG/kanjivg) and put them into `data/`.
    - Create an empty `assets/` folder.
